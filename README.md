@@ -171,6 +171,8 @@ decides whether anything changed; when it did, a bounded incremental refresh rep
 files plus their reverse importers (≤ 24 changed / ≤ 80 reparsed JS/TS files) and merges the scoped
 result into the previous graph under a file lock. Config/lockfile edits, export-surface changes,
 barrel files and non-JS/TS languages fall back to a full rebuild — correctness always wins over speed.
+Outside a Git working tree there is no probe to read, so freshness cannot be proven and the debounce
+window alone bounds the work: one rebuild per window rather than one per call.
 Each refreshed answer carries a structured `refresh` record (`none` / `incremental` / `full`, changed
 file count), so an agent can tell exactly which repository state it is reasoning about. The same
 guarantees hold across concurrent MCP clients sharing one canonical graph.
