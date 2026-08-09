@@ -13,6 +13,9 @@ export function createAutoRefresh(getApi) {
         if (!callCtx?.repoRoot || !callCtx?.graphPath) return {graph: null, refresh: null}
         const activePrecision = currentGraph?.graphPrecisionMode || defaultPrecisionMode()
         const probeKey = `${callCtx.graphPath}\0${currentGraph?.graphBuildMode || 'full'}\0${activePrecision}`
+        // This check stays ahead of the debounce on purpose: a TypeScript config can be gitignored,
+        // so the repository probe cannot see it change and the semantic fingerprint is the only
+        // detector. Speed must not buy itself a window where exact evidence goes stale unnoticed.
         let semanticInputsChanged = false
         if (activePrecision === 'lsp' && currentGraph) {
             try {
@@ -49,6 +52,11 @@ export function createAutoRefresh(getApi) {
         const fresh = loadGraph(callCtx.graphPath, {repoRoot: callCtx.repoRoot})
         const afterProbe = repositoryFreshnessProbe(callCtx.repoRoot)
         if (afterProbe && afterProbe === beforeProbe) probeCache.set(probeKey, {probe: afterProbe, checkedAt: Date.now()})
+        // A repository outside Git yields no probe at all, so this cache was never written and the
+        // debounce above could never engage: every single tool call rebuilt the whole graph. The
+        // probe stays the authority wherever it exists; where it cannot, the debounce bounds the
+        // cost to one rebuild per window instead of one per call.
+        else if (!afterProbe) probeCache.set(probeKey, {probe: null, checkedAt: Date.now()})
         else probeCache.delete(probeKey)
         const update = result.refresh || {kind: 'full', changedFiles: [], reason: 'automatic-refresh'}
         return {

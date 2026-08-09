@@ -154,7 +154,9 @@ export async function tInspectSymbol(g, args = {}, ctx = {}) {
     const targetId = String(node.id)
     if (!isSymbol(targetId)) {
         const result = {status: 'UNSUPPORTED', query, candidates: [{id: targetId, label: node.label || targetId, file: node.source_file || targetId}]}
-        return toolResult('inspect_symbol requires a symbol node, not a file node.', result)
+        // context_bundle delegates here and returns this result verbatim, so the text must not
+        // name inspect_symbol: an agent that called context_bundle would go debug the wrong tool.
+        return toolResult(`UNSUPPORTED — "${query}" resolves to a file node; this tool needs a symbol node (file#name@line). Use search_code or get_neighbors on that file to pick one.`, result)
     }
     const maxReferences = boundedInteger(args.max_references, 1_000, 1, 5_000)
     const maxContainers = boundedInteger(args.max_containers, 15, 1, 50)
