@@ -2,7 +2,7 @@
   "name": "weavatrix-js",
   "version": "0.3.16",
   "type": "module",
-  "description": "JavaScript engine of Weavatrix, the local repository intelligence MCP for AI coding agents: an always-fresh architecture graph with production-first evidence â€” blast radius, dead code, endpoints, clones, history, Health and architecture safeguards, with honestly labeled precision. The weavatrix npm package now ships the native Rust engine; this fork continues the JavaScript line.",
+  "description": "JavaScript engine of Weavatrix, the local repository intelligence MCP for AI coding agents: an always-fresh architecture graph with production-first evidence — blast radius, dead code, endpoints, clones, history, Health and architecture safeguards, with honestly labeled precision. The weavatrix npm package now ships the native Rust engine; this fork continues the JavaScript line.",
   "author": "Sergii Ziborov <sergii.ziborov@gmail.com>",
   "license": "MIT",
   "homepage": "https://weavatrix.com",
