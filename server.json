@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.sergii-ziborov/weavatrix-js",
+  "name": "io.github.weavatrix/weavatrix-js",
   "description": "Always-fresh local repo graph: LSP-backed impact, Health, dead code, endpoints, architecture.",
   "repository": {
     "url": "https://github.com/Weavatrix/weavatrix-js",
