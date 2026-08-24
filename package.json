@@ -13,7 +13,7 @@
   "bugs": {
     "url": "https://github.com/Weavatrix/weavatrix-js/issues"
   },
-  "mcpName": "io.github.weavatrix/weavatrix-js",
+  "mcpName": "io.github.Weavatrix/weavatrix-js",
   "engines": {
     "node": ">=18"
   },
