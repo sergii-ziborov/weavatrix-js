@@ -15,7 +15,7 @@ an issue that may already be resolved.
 Please do not open a public issue for a suspected vulnerability. Use GitHub's private vulnerability
 reporting flow:
 
-https://github.com/sergii-ziborov/weavatrix-js/security/advisories/new
+https://github.com/Weavatrix/weavatrix-js/security/advisories/new
 
 Include the affected Weavatrix version, operating system, MCP client, enabled capability groups,
 reproduction steps, expected boundary, observed behavior, and potential impact. Avoid including real

@@ -1,9 +1,15 @@
 # Weavatrix JS
 
+[![CI](https://github.com/Weavatrix/weavatrix-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Weavatrix/weavatrix-js/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/weavatrix-js.svg)](https://www.npmjs.com/package/weavatrix-js)
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Part of the [Weavatrix ecosystem](https://weavatrix.com/ecosystem). This repository preserves the explicit JavaScript engine line.
+
 > This is the JavaScript engine of Weavatrix, continued as `weavatrix-js`.
 > The [`weavatrix`](https://www.npmjs.com/package/weavatrix) npm package ships
 > the native Rust engine from
-> [weavatrix-rust](https://github.com/sergii-ziborov/weavatrix-rust) starting
+> [weavatrix-rust](https://github.com/Weavatrix/weavatrix-rust) starting
 > with 1.0.0; pin `weavatrix@0.3.14` or install `weavatrix-js` to stay on the
 > JavaScript implementation (including its LSP-assisted TypeScript path).
 
@@ -16,12 +22,12 @@ answers change impact, Health, dead-code review, duplicates, history and intende
 questions. **34 network-free tools. No repository data leaves your machine.**
 
 - Website: [weavatrix.com](https://weavatrix.com)
-- Source: [github.com/sergii-ziborov/weavatrix-js](https://github.com/sergii-ziborov/weavatrix-js)
+- Source: [github.com/Weavatrix/weavatrix-js](https://github.com/Weavatrix/weavatrix-js)
 - npm: [`weavatrix-js`](https://www.npmjs.com/package/weavatrix-js) — `npx -y weavatrix-js <repoRoot>`
 
 ## Primary native Rust engine
 
-[`weavatrix-rust`](https://github.com/sergii-ziborov/weavatrix-rust) is the
+[`weavatrix-rust`](https://github.com/Weavatrix/weavatrix-rust) is the
 pure-Rust read-only MCP and library implementation. Its default build exposes
 39 tools, covers the 34 read-only capabilities of this JavaScript line and adds cross-repository Git, vector
 search, semantic/SEO linking, and temporal-memory context through independent
@@ -36,12 +42,12 @@ The Rust engine does not invoke `git`, `rg`, Node.js, Python, a language server,
 or code from the analyzed repository. Use `--profile=all`, `code`, or `seo` to
 expose one bounded view without running duplicate MCP servers. Same-revision
 benchmarks and limitations are published in its
-[benchmark report](https://github.com/sergii-ziborov/weavatrix-rust/blob/main/docs/benchmarks.md).
+[benchmark report](https://github.com/Weavatrix/weavatrix-rust/blob/main/docs/benchmarks.md).
 
 This package is the complete offline engine under the MIT license: it reads and analyzes your code,
 initiates no outbound HTTP, and never edits your source. It is the read-only base of a layered stack —
-add [`weavatrix-refactor`](https://github.com/sergii-ziborov/weavatrix-refactor) (Apache-2.0) to apply
-hash-verified, reversible edits, or [`weavatrix-online`](https://github.com/sergii-ziborov/weavatrix-online)
+add [`weavatrix-refactor`](https://github.com/Weavatrix/weavatrix-refactor) (Apache-2.0) to apply
+hash-verified, reversible edits, or [`weavatrix-online`](https://github.com/Weavatrix/weavatrix-online)
 for authorized Cloud or self-hosted sync. Each is an optional superset that depends on this core through
 a supported extension API; the offline/online split is documented in
 [docs/adr/0001-v0.3-offline-online-split.md](docs/adr/0001-v0.3-offline-online-split.md).
@@ -70,7 +76,7 @@ tool_timeout_sec = 60
 Or run from a clone:
 
 ```sh
-git clone https://github.com/sergii-ziborov/weavatrix-js
+git clone https://github.com/Weavatrix/weavatrix-js
 cd weavatrix-js && npm install
 claude mcp add -s user weavatrix-js -- node <path-to>/weavatrix-js/bin/weavatrix-mcp.mjs <repoRoot>
 ```
@@ -218,7 +224,7 @@ realpath escapes. Report suspected vulnerabilities privately as described in [SE
 
 Dependency vulnerability matching, advisory refresh and installed-package malware review are not
 part of this package. Those networked/security-review workflows live in
-[`weavatrix-online`](https://github.com/sergii-ziborov/weavatrix-online), so the local JS engine does
+[`weavatrix-online`](https://github.com/Weavatrix/weavatrix-online), so the local JS engine does
 not advertise a security verdict it cannot establish.
 
 ## Languages

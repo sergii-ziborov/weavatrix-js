@@ -3,7 +3,7 @@
   "name": "io.github.sergii-ziborov/weavatrix-js",
   "description": "Always-fresh local repo graph: LSP-backed impact, Health, dead code, endpoints, architecture.",
   "repository": {
-    "url": "https://github.com/sergii-ziborov/weavatrix-js",
+    "url": "https://github.com/Weavatrix/weavatrix-js",
     "source": "github"
   },
   "version": "0.3.16",

@@ -8,10 +8,10 @@
   "homepage": "https://weavatrix.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sergii-ziborov/weavatrix-js.git"
+    "url": "git+https://github.com/Weavatrix/weavatrix-js.git"
   },
   "bugs": {
-    "url": "https://github.com/sergii-ziborov/weavatrix-js/issues"
+    "url": "https://github.com/Weavatrix/weavatrix-js/issues"
   },
   "mcpName": "io.github.sergii-ziborov/weavatrix-js",
   "engines": {
