@@ -1,5 +1,7 @@
 # Weavatrix JS
 
+<img src="https://weavatrix.com/assets/weavatrix-mark.png" alt="Weavatrix" width="64" height="64">
+
 [![CI](https://github.com/Weavatrix/weavatrix-js/actions/workflows/ci.yml/badge.svg)](https://github.com/Weavatrix/weavatrix-js/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/weavatrix-js.svg)](https://www.npmjs.com/package/weavatrix-js)
 [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

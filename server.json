@@ -3,7 +3,7 @@
   "name": "io.github.Weavatrix/weavatrix-js",
   "description": "Always-fresh local repo graph: LSP-backed impact, Health, dead code, endpoints, architecture.",
   "repository": {
-    "url": "https://github.com/Weavatrix/weavatrix-js",
+    "url": "https://github.com/sergii-ziborov/weavatrix-js",
     "source": "github"
   },
   "version": "0.3.16",
@@ -15,7 +15,9 @@
       "identifier": "weavatrix-js",
       "version": "0.3.16",
       "runtimeHint": "npx",
-      "transport": { "type": "stdio" },
+      "transport": {
+        "type": "stdio"
+      },
       "packageArguments": [
         {
           "type": "positional",
@@ -51,6 +53,15 @@
           "format": "string",
           "isRequired": false
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://weavatrix.com/assets/weavatrix-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
       ]
     }
   ]
